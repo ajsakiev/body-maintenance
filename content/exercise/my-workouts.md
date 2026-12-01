@@ -4,7 +4,7 @@
 |---|---|---|---|---|---|---|
 | KB Pace | Hip Day | KB Heavy | Hip Day | KB Push | Full-Body Mobility | Rest |
 
-**Hip Primer every day**, including rest days. On kettlebell days, do it right before the warm-up.
+**Daily Primer every day**, including rest days. On kettlebell days, do it right before the warm-up.
 
 Every exercise links to the [Exercise Guide](content/exercise/exercise-guide.md). While the hip is sore, follow the [Hip Rules](content/exercise/exercise-guide.md#hip-rules).
 
@@ -12,7 +12,7 @@ Every exercise links to the [Exercise Guide](content/exercise/exercise-guide.md)
 
 ---
 
-## Every Day — Hip Primer (7 min)
+## Every Day — Daily Primer (7 min)
 
 | # | Move | Sets × time |
 |---|---|---|
@@ -61,14 +61,20 @@ Every exercise links to the [Exercise Guide](content/exercise/exercise-guide.md)
 
 ---
 
-## Tue — Hip Day (15 min)
+## Tue — Hip Day (20 min)
 
 | # | Move | Sets × reps |
 |---|---|---|
 | 1 | [Banded lateral walk](content/exercise/exercise-guide.md#banded-lateral-walk) | 3 × 10 steps each way |
-| 2 | [Side plank on the knees](content/exercise/exercise-guide.md#side-plank-on-the-knees) | 3 × 20–30 sec per side |
+| 2 | [Kneeling side plank with leg raise](content/exercise/exercise-guide.md#kneeling-side-plank-with-leg-raise) | 3 × 20–30 sec per side |
 | 3 | [Goblet squat, slow lower + pause](content/exercise/exercise-guide.md#goblet-squat) | 3 × 6 |
 | 4 | [Step-up](content/exercise/exercise-guide.md#step-up) | 3 × 8 per side |
+
+**Cool-down — 4 min**
+
+1. [Kneeling hip-flexor stretch](content/exercise/exercise-guide.md#kneeling-hip-flexor-stretch) — 45 sec per side
+2. [Adductor rock-back](content/exercise/exercise-guide.md#adductor-rock-back) — 8 slow per side
+3. [Wide-knee child's pose](content/exercise/exercise-guide.md#wide-knee-childs-pose) — 45 sec
 
 ---
 
@@ -109,14 +115,20 @@ Every exercise links to the [Exercise Guide](content/exercise/exercise-guide.md)
 
 ---
 
-## Thu — Hip Day (15 min)
+## Thu — Hip Day (20 min)
 
 | # | Move | Sets × reps |
 |---|---|---|
 | 1 | [Banded glute bridge](content/exercise/exercise-guide.md#banded-glute-bridge) | 3 × 10 |
 | 2 | [Hip hike off a step](content/exercise/exercise-guide.md#hip-hike) | 3 × 10 per side |
 | 3 | [Lateral step-down](content/exercise/exercise-guide.md#lateral-step-down) | 3 × 8 per side |
-| 4 | [Side plank on the knees](content/exercise/exercise-guide.md#side-plank-on-the-knees) | 3 × 20–30 sec per side |
+| 4 | [Kneeling side plank with leg raise](content/exercise/exercise-guide.md#kneeling-side-plank-with-leg-raise) | 3 × 20–30 sec per side |
+
+**Cool-down — 4 min**
+
+1. [Kneeling hip-flexor stretch](content/exercise/exercise-guide.md#kneeling-hip-flexor-stretch) — 45 sec per side
+2. [Adductor rock-back](content/exercise/exercise-guide.md#adductor-rock-back) — 8 slow per side
+3. [Wide-knee child's pose](content/exercise/exercise-guide.md#wide-knee-childs-pose) — 45 sec
 
 ---
 
@@ -200,4 +212,4 @@ Every exercise links to the [Exercise Guide](content/exercise/exercise-guide.md)
 
 ## Sun — Rest
 
-[Hip Primer](content/exercise/my-workouts.md#every-day-hip-primer-7-min) only.
+[Daily Primer](content/exercise/my-workouts.md#every-day-daily-primer-7-min) only.

@@ -273,7 +273,7 @@ These apply to everything on this page while your outer hip is sore.
 5. Turn around and do the other side
 **Common mistakes:** Leaning into the wall, letting the standing hip drop or push out to the side.
 **Progression:** 45-second holds → press harder.
-**Used in:** daily Hip Primer.
+**Used in:** Daily Primer.
 [Watch demos](https://www.youtube.com/results?search_query=standing+wall+glute+med+isometric)
 
 ### Banded Glute Bridge
@@ -285,10 +285,10 @@ These apply to everything on this page while your outer hip is sore.
 2. Press the knees out against the band
 3. Drive through the heels and lift the hips until the body is straight from knees to shoulders
 4. Squeeze 2 seconds at the top, lower slowly
-**Hold version (Hip Primer):** stay at the top for 30 seconds, knees pressing out.
+**Hold version (Daily Primer):** stay at the top for 30 seconds, knees pressing out.
 **Common mistakes:** Arching the lower back instead of using the glutes, knees falling in.
 **Progression:** Single-leg bridge.
-**Used in:** daily Hip Primer (hold); Thu Hip Day.
+**Used in:** Daily Primer (hold); Thu Hip Day.
 [Watch demos](https://www.youtube.com/results?search_query=banded+glute+bridge)
 
 ### Banded Lateral Walk
@@ -296,27 +296,29 @@ These apply to everything on this page while your outer hip is sore.
 **What it is:** Side-stepping in a half-squat with a mini band around the legs.
 **Why it's in your plan:** Directly trains the side-hip muscles (glute medius) that keep the knees from caving in and the pelvis level on one leg.
 **How to do it:**
-1. Band just above the knees, feet hip-width, slight squat
+1. Band around the feet (across the middle of the foot), feet hip-width, slight squat. Band at the feet is the hardest spot: the side-hip muscles do more of the work
 2. Step sideways about a foot, then bring the other foot halfway in — never let the feet touch
 3. Keep the toes pointing forward and the pelvis level
 4. 10 steps one way, 10 back
 **Common mistakes:** Standing up straight, leaning the torso, letting the trailing foot snap in.
-**Progression:** Band at the feet (harder than at the ankles or knees).
+**Progression:** Stronger band → 15 steps each way → a deeper half-squat.
 **Used in:** Tue Hip Day.
 [Watch demos](https://www.youtube.com/results?search_query=banded+lateral+walk+glute+medius)
 
-### Side Plank on the Knees
+### Kneeling Side Plank with Leg Raise
 
-**What it is:** A side plank with the knees bent, holding the body off the floor on one forearm and the knees.
-**Why it's in your plan:** Strong work for the side-hip muscles of the bottom leg, and for the side of the core. It's the most progressive side-hip exercise in your plan.
+**What it is:** A side plank on the forearm and the bottom knee, with the top leg straight and raised for the whole hold.
+**Why it's in your plan:** It works the side-hip muscles on both legs at once. The bottom hip holds the pelvis up, and the top hip holds the leg up. It also works the side of the core. It's the most progressive side-hip exercise in your plan.
 **How to do it:**
-1. Lie on your side, elbow under the shoulder, knees bent behind you
-2. Stack the hips, then lift them until the body is a straight line from head to knees
-3. Hold — don't let the hips sag or roll back
-**Hip note:** Your hip is off the floor, so the sore side can go down too. Stay within the pain rules.
-**Progression:** Full side plank (straight legs) → full side plank with a top-leg lift.
+1. Lie on your side, elbow under the shoulder, bottom knee bent behind you
+2. Top leg straight, in line with the body, toes pointing forward
+3. Lift the hips until the body is a straight line from head to bottom knee
+4. Raise the top leg to about hip height and hold it there for the whole set
+**Common mistakes:** Hips sagging or rolling back. Top leg drifting forward. Toes turning up toward the ceiling, which shifts the work to the front of the hip.
+**Hip note:** Your hip is off the floor, so the sore side can go down too. Keep the top leg in line with your body or slightly behind it, never crossing forward. Stay within the pain rules.
+**Progression:** Longer holds, up to 45 sec → full side plank (straight legs) → full side plank with a top-leg lift.
 **Used in:** Tue and Thu Hip Days.
-[Watch demos](https://www.youtube.com/results?search_query=kneeling+side+plank)
+[Watch demos](https://www.youtube.com/results?search_query=kneeling+side+plank+leg+raise+hip+abduction)
 
 ### Step-Up
 
@@ -403,7 +405,7 @@ These apply to everything on this page while your outer hip is sore.
 3. Heel stays flat. Rock back and repeat
 4. As it gets easier, move the foot farther from the wall
 **Progression:** Once a week, note the farthest distance where the knee still touches the wall with the heel down. Work at that distance.
-**Used in:** Daily Hip Primer, Sat Full-Body Mobility.
+**Used in:** Daily Primer, Sat Full-Body Mobility.
 [Watch demos](https://www.youtube.com/results?search_query=knee+to+wall+ankle+mobility)
 
 ### Single-Leg Calf Raise
@@ -454,7 +456,7 @@ These apply to everything on this page while your outer hip is sore.
 **Common mistakes:** Lower back lifting off the floor, moving fast.
 **Back note:** This is the strength behind the "tighten your core" that eases your lower-back pinch. Doing it daily is what makes that position easier to hold without thinking.
 **Progression:** 2 × 6 per side → 2 × 8 → straighter legs as they lower (harder on the core).
-**Used in:** Daily Hip Primer, Sat Full-Body Mobility.
+**Used in:** Daily Primer, Sat Full-Body Mobility.
 [Watch demos](https://www.youtube.com/results?search_query=dead+bug+exercise+proper+form)
 
 ### Standing Reset
@@ -534,7 +536,7 @@ These apply to everything on this page while your outer hip is sore.
 2. Tuck the tailbone under and squeeze the glute on the kneeling side — this is the key step
 3. Shift the hips forward slightly until you feel it in the front of the hip
 **Common mistakes:** Arching the lower back and leaning forward instead of tucking.
-**Used in:** Pace and Heavy cool-downs.
+**Used in:** Pace, Heavy and Hip Day cool-downs.
 [Watch demos](https://www.youtube.com/results?search_query=kneeling+hip+flexor+stretch+posterior+tilt)
 
 ### Couch Stretch
@@ -567,8 +569,22 @@ These apply to everything on this page while your outer hip is sore.
 **Why it's in your plan:** Relaxes the lower back and opens the inner hips.
 **How to do it:** Knees wide, big toes together. Sit back toward the heels and reach the arms forward on the floor. Breathe slowly.
 **Hip note:** Knees **wide**, not together — knees-together child's pose folds the hip into a position that squeezes the outer-hip tendon.
-**Used in:** Pace cool-down.
+**Used in:** Pace and Hip Day cool-downs.
 [Watch demos](https://www.youtube.com/results?search_query=wide+knee+childs+pose)
+
+### Adductor Rock-Back
+
+**What it is:** On hands and knees with one leg straight out to the side, rocking the hips back to stretch the inner thigh.
+**Why it's in your plan:** Tight inner-thigh muscles are a common part of a blocked deep squat. This opens them up without pressing on the outer-hip tendon, which the Hip Rules rule out for now.
+**How to do it:**
+1. Start on hands and knees, with padding under the knee
+2. Straighten one leg out to the side, foot flat, toes pointing forward
+3. Back flat, rock the hips back toward the kneeling heel until you feel a stretch in the inner thigh of the straight leg. Pause 2 seconds
+4. Rock forward again. 8 slow reps, then switch sides
+**Common mistakes:** Rounding the lower back to rock farther. Turning the straight leg's toes up toward the ceiling.
+**Hip note:** You should feel it in the inner thigh. If the outer hip hurts, shorten the rock.
+**Used in:** Tue and Thu Hip Day cool-downs.
+[Watch demos](https://www.youtube.com/results?search_query=adductor+rock+back+stretch)
 
 ### Supported Deep Squat Hold
 
