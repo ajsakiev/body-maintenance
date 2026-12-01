@@ -42,7 +42,7 @@ Kettlebell programs have also reduced neck, shoulder, and low-back pain in worki
 | Frequency | 3 sessions/week (2 minimum, 4 maximum) | Enough to progress; recoverable alongside a life |
 | Session length | 20-min AMRAP + 8-min warm-up + 5-min cool-down ≈ 35 min | The AMRAP is the work; the bookends are what keep you doing it in a year |
 | Movements per round | 3–4 | Long enough for variety, short enough to remember and count |
-| Round length | 45–90 seconds | Keeps the count honest and the pacing readable |
+| Round length | 45–90 seconds (Push runs about 2 min) | Keeps the count honest and the pacing readable. Push is the exception: every movement is one-arm, so a round has both sides of everything |
 | Reps per movement | 5–10 (3–5 on the heavy day) | Low enough that rep 8 of round 15 looks like rep 1 of round 1 |
 | Load | A bell you could do **double** the prescribed reps with, fresh | Leaves the margin that fatigue will consume |
 | Form standard | The round ends when form breaks, not when the reps are done | Ballistic lifts under fatigue are where the injuries live |
@@ -60,7 +60,7 @@ Same format, three different jobs. This is polarised training applied inside a s
 |---|---|---|---|---|---|---|
 | **Pace** | Aerobic base, movement practice | 6–7/10 | Working bell | 8–10 | Nose only, could speak in short sentences | Even splits, same rounds in the second 10 min as the first |
 | **Heavy** | Strength | 8/10 per rep, fully rested between | One size up | 3–5 | Rest until you could hold a conversation | 5–8 rounds with zero missed or ugly reps |
-| **Push** | Performance | 9/10 | Working bell | 5–8 | Mouth breathing fine in the last 5 min | Beat the log |
+| **Push** | Performance | 9/10 | Working bell | 5–8 | Mouth breathing fine in the last 5 min | 6–8 rounds the first time, then beat your last Push |
 
 The Pace day is where most people go wrong. It will feel too easy. That is the point — it is doing the same job as [Zone 2](content/exercise/cardio/zone2-training.md) work, and it is the day that makes the Push day possible. If your nose breathing fails, you have drifted into a Push session, and you now have two of them in a week and no base.
 
@@ -81,11 +81,11 @@ Everything you need, organised by pattern. Each column to the right is harder th
 | **Horizontal push** | Push-up | Push-up on the bell handle | Deficit or weighted push-up | Bodyweight is fine; keep it in |
 | **Pull** | Bent-over row | Renegade row | Double row | The one pattern kettlebells under-serve — never drop it |
 | **Carry / core** | Suitcase carry | Rack carry | Overhead carry | Distances, not reps |
-| **Shoulder health** | Halo | Windmill | Turkish get-up | Warm-up and cool-down, not inside the clock |
+| **Shoulder health** | Halo | Windmill | Turkish get-up | Off-day or cool-down work, not inside the clock |
 
 **Every round contains a hinge**, and at least one of push, pull, or squat. Across a week, all six patterns should appear.
 
-**Not inside an AMRAP:** the Turkish get-up (too slow, quality-first — it belongs in the warm-up), snatches until your one-arm swing is clean and boring, and anything you learned this week.
+**Not inside an AMRAP:** the Turkish get-up (too slow, quality-first — practise it on its own), snatches until your one-arm swing is clean and boring, and anything you learned this week.
 
 > [Source: Otto et al. (2012) — weightlifting vs. kettlebell training: strength, power and body composition](https://pubmed.ncbi.nlm.nih.gov/?term=Otto+weightlifting+kettlebell+training+vertical+jump+strength+body+composition) [MODERATE]
 
@@ -101,10 +101,10 @@ These are the Block 1 templates. Later blocks swap movements one column to the r
 
 | # | Movement | Reps |
 |---|---|---|
-| 1 | Two-hand swing | 10 |
-| 2 | Goblet squat | 5 |
-| 3 | Push-up | 5 |
-| 4 | Bent-over row | 5 per side |
+| 1 | [Two-hand swing](content/exercise/exercise-guide.md#two-hand-swing) | 10 |
+| 2 | [Goblet squat](content/exercise/exercise-guide.md#goblet-squat) | 5 |
+| 3 | [Push-up](content/exercise/exercise-guide.md#push-up) | 5 |
+| 4 | [Bent-over row](content/exercise/exercise-guide.md#one-arm-row) | 5 per side |
 
 Target: 8–12 rounds on first exposure, at a bell you can swing 20 clean reps with when fresh. One round takes about 75 seconds even with no rest, and nose breathing means you will need short breathers, so the first score is lower than it looks like it should be. Fifteen rounds (150 swings) is the trigger to move up a bell (below).
 
@@ -116,10 +116,10 @@ This is also the Benchmark workout. In test weeks you run it as a test instead o
 
 | # | Movement | Reps |
 |---|---|---|
-| 1 | Clean & strict press | 3 per side |
-| 2 | Front squat, rack position | 5 per side |
-| 3 | Kettlebell deadlift *(heaviest bell you have)* | 5 |
-| 4 | Suitcase carry | 20 m per side |
+| 1 | [Clean](content/exercise/exercise-guide.md#clean) & [strict press](content/exercise/exercise-guide.md#strict-press) | 3 per side |
+| 2 | [Front squat, rack position](content/exercise/exercise-guide.md#front-squat-rack-position) | 5 per side |
+| 3 | [Kettlebell deadlift](content/exercise/exercise-guide.md#kettlebell-deadlift) *(heaviest bell you have)* | 5 |
+| 4 | [Suitcase carry](content/exercise/exercise-guide.md#suitcase-carry) | 20 m per side |
 
 Target: 5–8 rounds, every rep clean. Each round is about two minutes of work before any rest, so the count stays low. This day is closest in spirit to the [Year One Gym Program](content/exercise/strength/gym-program.md) — heavy enough to drive neural adaptation, rested enough that the load stays honest.
 
@@ -129,12 +129,16 @@ Target: 5–8 rounds, every rep clean. Each round is about two minutes of work b
 
 | # | Movement | Reps |
 |---|---|---|
-| 1 | One-arm swing *(or 16 two-hand)* | 8 per side |
-| 2 | Goblet reverse lunge | 5 per side |
-| 3 | Push press | 5 per side |
-| 4 | One-arm row | 5 per side |
+| 1 | [One-arm swing](content/exercise/exercise-guide.md#one-arm-swing) *(or 16 two-hand)* | 8 per side |
+| 2 | [Goblet reverse lunge](content/exercise/exercise-guide.md#reverse-lunge) | 5 per side |
+| 3 | [Push press](content/exercise/exercise-guide.md#push-press) | 5 per side |
+| 4 | [One-arm row](content/exercise/exercise-guide.md#one-arm-row) | 5 per side |
 
-Target: whatever beats the last Push session by a round or a partial. Log it.
+Target: **6–8 rounds the first time.** After that, beat your last Push session by a partial round or more. Log it.
+
+Don't compare these rounds with Pace or Heavy rounds. Every movement here is one-arm, so a Push round is **46 reps** (16 swings + 10 lunges + 10 presses + 10 rows), plus a clean on each side to get the bell up for the press. That's about 1.5× a Pace round, and about 2 min 20 sec of work before any rest. So fewer rounds than on Pace is expected, even at a higher effort.
+
+Because one round is a big chunk of the score, a partial round counts. **Score Push in total reps:** rounds × 46 + partial reps. Going from 7 rounds to 7 rounds + 20 reps is real progress, even though the round count didn't change.
 
 **Counting "per side":** one round means both sides done. When you note partial rounds, note the movement and rep you reached — "12 rounds + 10 swings + 3 squats".
 
@@ -252,7 +256,7 @@ Standard bells step in 4 kg increments (8, 12, 16, 20, 24, 28, 32 kg — roughly
 | Press | Full lockout with the bicep by the ear, ribs down, no lean-back |
 | Push-up | Chest to fist height, body in one line, elbows at ~45° |
 | Row | Torso still, bell to the hip, shoulder blade pulling the weight, not the arm |
-| Lunge | Rear knee kisses the floor, front shin near vertical, no wobble on the way up |
+| Lunge | Feet hip-width, not in a line. Rear knee kisses the floor, front shin near vertical, no wobble on the way up |
 | Carry | Tall, ribs down, shoulders level, no lean away from the bell |
 
 ---
@@ -287,14 +291,21 @@ Common starting points — adjust to your own tests: 12–16 kg working bell for
 
 ## Warm-up & Cool-down
 
-**Warm-up — 8 minutes, every session:**
+**Warm-up — about 5 minutes, every session, straight through:**
 
-1. 2 min easy movement — brisk walk, skipping, jog in place. Raise temperature, nothing more
-2. 3–4 movements from the [Daily Mobility Routine](content/exercise/mobility/daily-routine.md), biased to [hips](content/exercise/mobility/hips.md) and [thoracic spine](content/exercise/mobility/thoracic-spine.md)
-3. Bell ramp with the working bell: 10 halos, 5 goblet squats with a 3-second pause at the bottom, 5 slow deadlifts, 2 × 10 swings building to full speed, 3 cleans per side, 3 presses per side
-4. **Heavy day only:** one slow Turkish get-up per side before the ramp
+1. 30 [jumping jacks](content/exercise/exercise-guide.md#jumping-jacks)
+2. 10 [bodyweight squats](content/exercise/exercise-guide.md#bodyweight-squat)
+3. 10 [hip hinges](content/exercise/exercise-guide.md#hip-hinge), hands on hips — push the hips back, keep the back flat
+4. 5 [inchworms with a push-up](content/exercise/exercise-guide.md#inchworm-with-push-up) at the bottom
+5. 5 [reverse lunges](content/exercise/exercise-guide.md#reverse-lunge) per side
+6. 3 [world's greatest stretches](content/exercise/exercise-guide.md#worlds-greatest-stretch) per side
+7. 5 slow [kettlebell deadlifts](content/exercise/exercise-guide.md#kettlebell-deadlift) with the working bell
+8. 10 [swings](content/exercise/exercise-guide.md#two-hand-swing)
+9. **Heavy day only:** 3 [clean](content/exercise/exercise-guide.md#clean) & [presses](content/exercise/exercise-guide.md#strict-press) per side with the working bell
 
-The ramp is not optional. The deadlifts set the hinge before the swings speed it up, and the first ten swings tell you what today's hinge looks like before you commit to twenty minutes of it. The cleans keep the Heavy day's opening lift practised every session.
+Moves 1–6 are bodyweight and cover the same ground as a mobility routine: temperature, squat, hinge, shoulders, hips, and upper back. For longer mobility work on off days, see the [Daily Mobility Routine](content/exercise/mobility/daily-routine.md).
+
+The bell only comes out at the end, and that part is not optional. The deadlifts set the hinge before the swings speed it up, and the first ten swings tell you what today's hinge looks like before you commit to twenty minutes of it. On Heavy day, the clean & presses rehearse the session's opening lift with a lighter bell.
 
 **During:** a visible timer, a way to count rounds you don't have to think about (a tally on paper, or a clicker), and water within reach.
 
@@ -328,7 +339,7 @@ One line per session, in any notes app.
 Date | Session (Pace / Heavy / Push / Benchmark) | Bell | Rounds + partial | RPE /10 | Nasal? Y/N | Notes
 ```
 
-The Benchmark score every four weeks answers the big question. Record it in the [Kettlebell Benchmark Log](content/exercise/strength/kettlebell-log.md). The Push log answers the weekly one — *did I beat last time?* The Nasal column keeps the Pace day honest, which is the column people stop filling in first, and it's the one that matters most.
+The Benchmark score every four weeks answers the big question. Record it, and every other session, in the [Kettlebell Log](content/exercise/strength/kettlebell-log.md). The Push log answers the weekly one — *did I beat last time?* The Nasal column keeps the Pace day honest, which is the column people stop filling in first, and it's the one that matters most.
 
 ---
 
@@ -374,8 +385,9 @@ See [Recovery & Sleep](content/exercise/recovery-sleep.md) and [Active vs. Passi
 
 ## See Also
 
-- [Kettlebell Sessions](content/exercise/strength/kettlebell-sessions.md) — just the three workouts, warm-ups included, for use at the gym
-- [Kettlebell Benchmark Log](content/exercise/strength/kettlebell-log.md) — your Benchmark scores, week by week
+- [My Workouts](content/exercise/my-workouts.md) — the full week, workouts only, for use at the gym
+- [Exercise Guide](content/exercise/exercise-guide.md) — how to do every movement in this program, with cues and demos
+- [Kettlebell Log](content/exercise/strength/kettlebell-log.md) — every session and your Benchmark scores
 - [Year One Gym Program](content/exercise/strength/gym-program.md) — the barbell program this pairs with
 - [Relative Strength](content/exercise/strength/relative-strength.md) — why heavy-and-rested beats light-and-breathless for getting strong
 - [Movements & Equipment](content/exercise/strength/movement-library.md) — where the kettlebell patterns sit among the alternatives

@@ -12,6 +12,14 @@
       "icon": "◈",
       "children": [
         {
+          "title": "My Workouts",
+          "file": "content/exercise/my-workouts.md",
+          "children": [
+            { "title": "Exercise Guide", "file": "content/exercise/exercise-guide.md" },
+            { "title": "Kettlebell Log", "file": "content/exercise/strength/kettlebell-log.md" }
+          ]
+        },
+        {
           "title": "Mobility & Flexibility",
           "file": "content/exercise/mobility-flexibility.md",
           "children": [
@@ -40,8 +48,6 @@
             { "title": "Relative Strength", "file": "content/exercise/strength/relative-strength.md" },
             { "title": "Year One Gym Program", "file": "content/exercise/strength/gym-program.md" },
             { "title": "Kettlebell AMRAP Program", "file": "content/exercise/strength/kettlebell-amrap.md" },
-            { "title": "Kettlebell Sessions", "file": "content/exercise/strength/kettlebell-sessions.md" },
-            { "title": "Kettlebell Benchmark Log", "file": "content/exercise/strength/kettlebell-log.md" },
             { "title": "Movements & Equipment", "file": "content/exercise/strength/movement-library.md" }
           ]
         },
