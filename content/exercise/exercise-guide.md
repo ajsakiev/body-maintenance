@@ -268,10 +268,11 @@ These apply to everything on this page while your outer hip is sore.
 **How to do it:**
 1. Stand side-on to a wall, about a foot away
 2. Lift the leg nearest the wall so the knee is bent at hip height and the outside of the knee touches the wall (a folded towel helps)
-3. Press the knee into the wall at moderate effort — nothing moves
-4. Stand tall on the other leg, pelvis level, for 30 seconds
-5. Turn around and do the other side
-**Common mistakes:** Leaning into the wall, letting the standing hip drop or push out to the side.
+3. Press the knee into the wall at moderate effort — nothing moves. Drive from the side of the hip; the knee is only the contact point
+4. Let the shin hang straight down under the knee, foot relaxed (toes up or neutral, either is fine)
+5. Stand tall on the other leg, pelvis level, for 30 seconds. Both hips are working: the lifted leg presses, the standing leg holds the pelvis level. Feeling it more in either one is fine
+6. Turn around and do the other side
+**Common mistakes:** Leaning into the wall, letting the standing hip drop or push out to the side, letting the foot swing in toward the other leg (that turns the press into an outward hip rotation, the motion that hurts).
 **Progression:** 45-second holds → press harder.
 **Used in:** Daily Primer.
 [Watch demos](https://www.youtube.com/results?search_query=standing+wall+glute+med+isometric)
@@ -401,9 +402,10 @@ These apply to everything on this page while your outer hip is sore.
 **Why it's in your plan:** Stiff ankles are a common reason squats feel blocked — when the ankle can't bend, the heels lift or the torso folds.
 **How to do it:**
 1. Face a wall, one foot about 10 cm (4 in) away, toes pointing at the wall
-2. Rock the knee forward toward the wall, over the second and third toes
+2. Rock the knee forward toward the wall, over the second and third toes. The hips travel forward with the knee; don't sink them straight down. The shin tilting forward is what stretches the ankle
 3. Heel stays flat. Rock back and repeat
 4. As it gets easier, move the foot farther from the wall
+**Common mistakes:** Sinking the hips straight down (the knee bends but the shin barely tilts), the heel lifting, the knee caving inward.
 **Progression:** Once a week, note the farthest distance where the knee still touches the wall with the heel down. Work at that distance.
 **Used in:** Daily Primer, Sat Full-Body Mobility.
 [Watch demos](https://www.youtube.com/results?search_query=knee+to+wall+ankle+mobility)
